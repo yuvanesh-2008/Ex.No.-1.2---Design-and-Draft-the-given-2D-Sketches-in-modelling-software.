@@ -14,8 +14,13 @@
  2.	Select the plane for sketching. 
  3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
  
- <img width="916" height="645" alt="image" src="https://github.com/user-attachments/assets/24782cdc-56a1-4227-96d4-fecac4723722" />
-<img width="916" height="645" alt="image" src="https://github.com/user-attachments/assets/1c76ed09-0efc-403c-86fe-4906f7ddd3e9" />
+ 
+ 
+<img width="1022" height="797" alt="WhatsApp Image 2026-12-04 at 3 25 05 PM" src="https://github.com/user-attachments/assets/4467c0ec-658e-4062-b554-aac1348b35bf" />
+
+<img width="976" height="625" alt="WhatsApp Image 2026-12-04 at 3 25 43 PM" src="https://github.com/user-attachments/assets/2e69d099-4b53-4d7b-914c-705c0d651285" />
+
+
 
  
  ## SKETCH
