@@ -15,10 +15,13 @@
  3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
  
  
- 
-<img width="1022" height="797" alt="WhatsApp Image 2026-12-04 at 3 25 05 PM" src="https://github.com/user-attachments/assets/4467c0ec-658e-4062-b554-aac1348b35bf" />
+<img width="1320" height="873" alt="WhatsApp Image 2026-12-04 at 3 35 28 PM" src="https://github.com/user-attachments/assets/bedb8bc3-848c-4ba3-8dc1-98d2dabf39c3" />
 
-<img width="976" height="625" alt="WhatsApp Image 2026-12-04 at 3 25 43 PM" src="https://github.com/user-attachments/assets/2e69d099-4b53-4d7b-914c-705c0d651285" />
+
+
+<img width="1328" height="877" alt="WhatsApp Image 2026-12-04 at 3 35 47 PM" src="https://github.com/user-attachments/assets/ede8de75-e398-4a29-8864-feb49f44d4b2" />
+
+
 
 
 
